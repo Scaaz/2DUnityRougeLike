@@ -58,3 +58,13 @@ sysinfo.txt
 # Crashlytics generated file
 crashlytics-build.properties
 
+
+# Local Unity editor state and signing credentials
+[Uu]ser[Ss]ettings/
+*.keystore
+*.jks
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
